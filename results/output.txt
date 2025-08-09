@@ -1,0 +1,375 @@
+==================================================
+Starting TUDataset experiments
+==================================================
+Unique labels in dataset: tensor([0, 1])
+Label distribution: tensor([663, 450])
+
+>> Training GCN on TUDataset
+
+>>> Pooling Method: AVG
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6589, Val: 0.6566, Test: 0.6012, Time: 0.14s
+FullGraph Epoch: 020, Loss: 0.6327, Val: 0.7229, Test: 0.6607, Time: 0.15s
+FullGraph Epoch: 030, Loss: 0.6225, Val: 0.7349, Test: 0.6667, Time: 0.18s
+FullGraph Epoch: 040, Loss: 0.6139, Val: 0.7530, Test: 0.6845, Time: 0.20s
+FullGraph Epoch: 050, Loss: 0.6132, Val: 0.7470, Test: 0.6548, Time: 0.16s
+FullGraph Epoch: 060, Loss: 0.6091, Val: 0.7590, Test: 0.6905, Time: 0.20s
+FullGraph Epoch: 070, Loss: 0.6068, Val: 0.7590, Test: 0.6845, Time: 0.21s
+FullGraph Epoch: 080, Loss: 0.6117, Val: 0.7229, Test: 0.6607, Time: 0.21s
+FullGraph Epoch: 090, Loss: 0.6033, Val: 0.7289, Test: 0.7024, Time: 0.15s
+FullGraph Epoch: 100, Loss: 0.6098, Val: 0.7470, Test: 0.7143, Time: 0.16s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.6264, Val: 0.7169, Test: 0.6964, Time: 0.28s
+Subgraph Epoch: 020, Loss: 0.6332, Val: 0.7470, Test: 0.7083, Time: 0.28s
+Subgraph Epoch: 030, Loss: 0.6281, Val: 0.7108, Test: 0.6964, Time: 0.27s
+Subgraph Epoch: 040, Loss: 0.6250, Val: 0.7169, Test: 0.6667, Time: 0.26s
+Subgraph Epoch: 050, Loss: 0.6262, Val: 0.7048, Test: 0.7024, Time: 0.33s
+Subgraph Epoch: 060, Loss: 0.6214, Val: 0.7169, Test: 0.6369, Time: 0.44s
+Subgraph Epoch: 070, Loss: 0.6229, Val: 0.7410, Test: 0.7143, Time: 0.50s
+Subgraph Epoch: 080, Loss: 0.6236, Val: 0.7108, Test: 0.7024, Time: 0.59s
+Subgraph Epoch: 090, Loss: 0.6215, Val: 0.7410, Test: 0.6667, Time: 0.66s
+Subgraph Epoch: 100, Loss: 0.6141, Val: 0.6988, Test: 0.6964, Time: 0.70s
+
+>>> Pooling Method: MAX
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6414, Val: 0.6145, Test: 0.5655, Time: 0.19s
+FullGraph Epoch: 020, Loss: 0.6231, Val: 0.6687, Test: 0.7024, Time: 0.18s
+FullGraph Epoch: 030, Loss: 0.5670, Val: 0.7289, Test: 0.7679, Time: 0.22s
+FullGraph Epoch: 040, Loss: 0.5330, Val: 0.6506, Test: 0.7024, Time: 0.18s
+FullGraph Epoch: 050, Loss: 0.5350, Val: 0.6928, Test: 0.7262, Time: 0.22s
+FullGraph Epoch: 060, Loss: 0.5234, Val: 0.6386, Test: 0.6548, Time: 0.20s
+FullGraph Epoch: 070, Loss: 0.5227, Val: 0.6386, Test: 0.6310, Time: 0.21s
+FullGraph Epoch: 080, Loss: 0.5209, Val: 0.6627, Test: 0.6845, Time: 0.19s
+FullGraph Epoch: 090, Loss: 0.5157, Val: 0.6506, Test: 0.6488, Time: 0.21s
+FullGraph Epoch: 100, Loss: 0.5223, Val: 0.6747, Test: 0.7262, Time: 0.20s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5387, Val: 0.5843, Test: 0.5833, Time: 0.37s
+Subgraph Epoch: 020, Loss: 0.5471, Val: 0.6446, Test: 0.6429, Time: 0.36s
+Subgraph Epoch: 030, Loss: 0.5474, Val: 0.5542, Test: 0.5833, Time: 0.38s
+Subgraph Epoch: 040, Loss: 0.5422, Val: 0.5482, Test: 0.5655, Time: 0.35s
+Subgraph Epoch: 050, Loss: 0.5565, Val: 0.4398, Test: 0.5179, Time: 0.38s
+Subgraph Epoch: 060, Loss: 0.5355, Val: 0.3855, Test: 0.4345, Time: 0.76s
+Subgraph Epoch: 070, Loss: 0.5421, Val: 0.4398, Test: 0.4881, Time: 1.09s
+Subgraph Epoch: 080, Loss: 0.5325, Val: 0.4398, Test: 0.4762, Time: 0.72s
+Subgraph Epoch: 090, Loss: 0.5324, Val: 0.3855, Test: 0.4345, Time: 0.82s
+Subgraph Epoch: 100, Loss: 0.5271, Val: 0.4036, Test: 0.4583, Time: 1.00s
+
+>>> Pooling Method: MIN
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6269, Val: 0.6506, Test: 0.6429, Time: 0.48s
+FullGraph Epoch: 020, Loss: 0.6040, Val: 0.6807, Test: 0.6726, Time: 0.43s
+FullGraph Epoch: 030, Loss: 0.5790, Val: 0.7108, Test: 0.6607, Time: 0.45s
+FullGraph Epoch: 040, Loss: 0.5668, Val: 0.7470, Test: 0.6607, Time: 0.35s
+FullGraph Epoch: 050, Loss: 0.5568, Val: 0.7530, Test: 0.7262, Time: 0.47s
+FullGraph Epoch: 060, Loss: 0.5483, Val: 0.7349, Test: 0.7202, Time: 0.43s
+FullGraph Epoch: 070, Loss: 0.5466, Val: 0.7651, Test: 0.7679, Time: 0.39s
+FullGraph Epoch: 080, Loss: 0.5478, Val: 0.7590, Test: 0.7619, Time: 0.45s
+FullGraph Epoch: 090, Loss: 0.5506, Val: 0.7410, Test: 0.7738, Time: 0.39s
+FullGraph Epoch: 100, Loss: 0.5474, Val: 0.7108, Test: 0.7679, Time: 0.42s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5846, Val: 0.6807, Test: 0.7679, Time: 1.98s
+Subgraph Epoch: 020, Loss: 0.5723, Val: 0.6687, Test: 0.7619, Time: 2.13s
+Subgraph Epoch: 030, Loss: 0.5758, Val: 0.6988, Test: 0.7798, Time: 1.68s
+Subgraph Epoch: 040, Loss: 0.5516, Val: 0.6988, Test: 0.7738, Time: 1.87s
+Subgraph Epoch: 050, Loss: 0.5592, Val: 0.6988, Test: 0.8036, Time: 2.04s
+Subgraph Epoch: 060, Loss: 0.5510, Val: 0.6867, Test: 0.7440, Time: 3.53s
+Subgraph Epoch: 070, Loss: 0.5492, Val: 0.6386, Test: 0.7321, Time: 0.62s
+Subgraph Epoch: 080, Loss: 0.5580, Val: 0.6867, Test: 0.7798, Time: 0.81s
+Subgraph Epoch: 090, Loss: 0.5639, Val: 0.6446, Test: 0.7381, Time: 1.43s
+Subgraph Epoch: 100, Loss: 0.5504, Val: 0.7048, Test: 0.7798, Time: 0.88s
+
+>> Training GAT on TUDataset
+
+>>> Pooling Method: AVG
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6657, Val: 0.6325, Test: 0.5833, Time: 0.27s
+FullGraph Epoch: 020, Loss: 0.6402, Val: 0.6506, Test: 0.6012, Time: 0.32s
+FullGraph Epoch: 030, Loss: 0.6329, Val: 0.7410, Test: 0.6488, Time: 0.28s
+FullGraph Epoch: 040, Loss: 0.6338, Val: 0.7410, Test: 0.7024, Time: 0.34s
+FullGraph Epoch: 050, Loss: 0.6210, Val: 0.7470, Test: 0.6726, Time: 0.30s
+FullGraph Epoch: 060, Loss: 0.6155, Val: 0.7410, Test: 0.6845, Time: 0.32s
+FullGraph Epoch: 070, Loss: 0.6187, Val: 0.7470, Test: 0.7143, Time: 0.32s
+FullGraph Epoch: 080, Loss: 0.6132, Val: 0.7530, Test: 0.7024, Time: 0.28s
+FullGraph Epoch: 090, Loss: 0.6037, Val: 0.7289, Test: 0.7083, Time: 0.32s
+FullGraph Epoch: 100, Loss: 0.6129, Val: 0.7470, Test: 0.6845, Time: 0.29s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.6306, Val: 0.7229, Test: 0.6964, Time: 0.44s
+Subgraph Epoch: 020, Loss: 0.6212, Val: 0.7229, Test: 0.6250, Time: 0.45s
+Subgraph Epoch: 030, Loss: 0.6204, Val: 0.7169, Test: 0.6310, Time: 0.40s
+Subgraph Epoch: 040, Loss: 0.6310, Val: 0.6566, Test: 0.6726, Time: 0.43s
+Subgraph Epoch: 050, Loss: 0.6186, Val: 0.6928, Test: 0.6905, Time: 0.39s
+Subgraph Epoch: 060, Loss: 0.6274, Val: 0.7048, Test: 0.6250, Time: 0.47s
+Subgraph Epoch: 070, Loss: 0.6325, Val: 0.7169, Test: 0.6310, Time: 0.82s
+Subgraph Epoch: 080, Loss: 0.6276, Val: 0.6988, Test: 0.7024, Time: 0.98s
+Subgraph Epoch: 090, Loss: 0.6222, Val: 0.6747, Test: 0.6131, Time: 1.02s
+Subgraph Epoch: 100, Loss: 0.6242, Val: 0.7289, Test: 0.6488, Time: 1.04s
+
+>>> Pooling Method: MAX
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6535, Val: 0.6747, Test: 0.7024, Time: 0.26s
+FullGraph Epoch: 020, Loss: 0.6351, Val: 0.6747, Test: 0.7202, Time: 0.25s
+FullGraph Epoch: 030, Loss: 0.6263, Val: 0.6566, Test: 0.7143, Time: 0.26s
+FullGraph Epoch: 040, Loss: 0.5993, Val: 0.3855, Test: 0.4345, Time: 0.27s
+FullGraph Epoch: 050, Loss: 0.5687, Val: 0.3855, Test: 0.4345, Time: 0.25s
+FullGraph Epoch: 060, Loss: 0.5614, Val: 0.3855, Test: 0.4345, Time: 0.23s
+FullGraph Epoch: 070, Loss: 0.5802, Val: 0.3855, Test: 0.4345, Time: 0.26s
+FullGraph Epoch: 080, Loss: 0.5455, Val: 0.3855, Test: 0.4345, Time: 0.25s
+FullGraph Epoch: 090, Loss: 0.5349, Val: 0.3855, Test: 0.4345, Time: 0.25s
+FullGraph Epoch: 100, Loss: 0.5367, Val: 0.3855, Test: 0.4345, Time: 0.31s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5801, Val: 0.3855, Test: 0.4345, Time: 0.43s
+Subgraph Epoch: 020, Loss: 0.5865, Val: 0.3855, Test: 0.4345, Time: 0.43s
+Subgraph Epoch: 030, Loss: 0.5578, Val: 0.3855, Test: 0.4345, Time: 0.44s
+Subgraph Epoch: 040, Loss: 0.5590, Val: 0.3855, Test: 0.4345, Time: 0.43s
+Subgraph Epoch: 050, Loss: 0.5692, Val: 0.3855, Test: 0.4345, Time: 0.42s
+Subgraph Epoch: 060, Loss: 0.5655, Val: 0.3855, Test: 0.4345, Time: 0.52s
+Subgraph Epoch: 070, Loss: 0.5467, Val: 0.3855, Test: 0.4345, Time: 0.75s
+Subgraph Epoch: 080, Loss: 0.5419, Val: 0.3855, Test: 0.4345, Time: 0.83s
+Subgraph Epoch: 090, Loss: 0.5784, Val: 0.3855, Test: 0.4345, Time: 0.82s
+Subgraph Epoch: 100, Loss: 0.5615, Val: 0.3855, Test: 0.4345, Time: 0.93s
+
+>>> Pooling Method: MIN
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6973, Val: 0.4398, Test: 0.5060, Time: 0.25s
+FullGraph Epoch: 020, Loss: 0.6686, Val: 0.6446, Test: 0.6548, Time: 0.27s
+FullGraph Epoch: 030, Loss: 0.6151, Val: 0.6145, Test: 0.5655, Time: 0.23s
+FullGraph Epoch: 040, Loss: 0.6096, Val: 0.6205, Test: 0.5833, Time: 0.25s
+FullGraph Epoch: 050, Loss: 0.6042, Val: 0.6807, Test: 0.6429, Time: 0.25s
+FullGraph Epoch: 060, Loss: 0.5844, Val: 0.6687, Test: 0.6250, Time: 0.26s
+FullGraph Epoch: 070, Loss: 0.5821, Val: 0.6747, Test: 0.6548, Time: 0.28s
+FullGraph Epoch: 080, Loss: 0.5702, Val: 0.7108, Test: 0.6905, Time: 0.26s
+FullGraph Epoch: 090, Loss: 0.5636, Val: 0.7108, Test: 0.7202, Time: 0.27s
+FullGraph Epoch: 100, Loss: 0.5630, Val: 0.7410, Test: 0.7321, Time: 0.24s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5731, Val: 0.7048, Test: 0.7976, Time: 0.43s
+Subgraph Epoch: 020, Loss: 0.5728, Val: 0.6988, Test: 0.8155, Time: 0.44s
+Subgraph Epoch: 030, Loss: 0.5764, Val: 0.6928, Test: 0.7917, Time: 0.38s
+Subgraph Epoch: 040, Loss: 0.5497, Val: 0.7229, Test: 0.7738, Time: 0.40s
+Subgraph Epoch: 050, Loss: 0.5619, Val: 0.7169, Test: 0.7976, Time: 0.48s
+Subgraph Epoch: 060, Loss: 0.5658, Val: 0.7108, Test: 0.7738, Time: 0.57s
+Subgraph Epoch: 070, Loss: 0.5700, Val: 0.7169, Test: 0.7679, Time: 0.78s
+Subgraph Epoch: 080, Loss: 0.5605, Val: 0.7108, Test: 0.7738, Time: 0.79s
+Subgraph Epoch: 090, Loss: 0.5757, Val: 0.7229, Test: 0.7619, Time: 0.84s
+Subgraph Epoch: 100, Loss: 0.5866, Val: 0.6988, Test: 0.7798, Time: 0.85s
+
+>> Training SAGE on TUDataset
+
+>>> Pooling Method: AVG
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6941, Val: 0.6566, Test: 0.6250, Time: 0.17s
+FullGraph Epoch: 020, Loss: 0.6566, Val: 0.6747, Test: 0.6369, Time: 0.13s
+FullGraph Epoch: 030, Loss: 0.6441, Val: 0.6566, Test: 0.6190, Time: 0.16s
+FullGraph Epoch: 040, Loss: 0.6360, Val: 0.6687, Test: 0.6250, Time: 0.13s
+FullGraph Epoch: 050, Loss: 0.6387, Val: 0.6566, Test: 0.6488, Time: 0.13s
+FullGraph Epoch: 060, Loss: 0.6320, Val: 0.6627, Test: 0.6131, Time: 0.16s
+FullGraph Epoch: 070, Loss: 0.6242, Val: 0.7289, Test: 0.6667, Time: 0.13s
+FullGraph Epoch: 080, Loss: 0.6169, Val: 0.7229, Test: 0.6905, Time: 0.15s
+FullGraph Epoch: 090, Loss: 0.6237, Val: 0.7349, Test: 0.6607, Time: 0.14s
+FullGraph Epoch: 100, Loss: 0.6201, Val: 0.7108, Test: 0.6786, Time: 0.16s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.6322, Val: 0.6747, Test: 0.6250, Time: 0.23s
+Subgraph Epoch: 020, Loss: 0.6318, Val: 0.7048, Test: 0.7202, Time: 0.27s
+Subgraph Epoch: 030, Loss: 0.6266, Val: 0.6807, Test: 0.7024, Time: 0.26s
+Subgraph Epoch: 040, Loss: 0.6285, Val: 0.7349, Test: 0.6607, Time: 0.32s
+Subgraph Epoch: 050, Loss: 0.6181, Val: 0.7048, Test: 0.6310, Time: 0.30s
+Subgraph Epoch: 060, Loss: 0.6210, Val: 0.6807, Test: 0.6964, Time: 0.70s
+Subgraph Epoch: 070, Loss: 0.6292, Val: 0.7349, Test: 0.6786, Time: 0.72s
+Subgraph Epoch: 080, Loss: 0.6123, Val: 0.7048, Test: 0.6488, Time: 0.75s
+Subgraph Epoch: 090, Loss: 0.6162, Val: 0.6928, Test: 0.6488, Time: 0.93s
+Subgraph Epoch: 100, Loss: 0.6338, Val: 0.7289, Test: 0.7321, Time: 0.75s
+
+>>> Pooling Method: MAX
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.7262, Val: 0.6145, Test: 0.5655, Time: 0.16s
+FullGraph Epoch: 020, Loss: 0.6484, Val: 0.6145, Test: 0.5655, Time: 0.19s
+FullGraph Epoch: 030, Loss: 0.6426, Val: 0.6145, Test: 0.5655, Time: 0.14s
+FullGraph Epoch: 040, Loss: 0.6275, Val: 0.6145, Test: 0.5833, Time: 0.16s
+FullGraph Epoch: 050, Loss: 0.6095, Val: 0.7108, Test: 0.6667, Time: 0.14s
+FullGraph Epoch: 060, Loss: 0.6060, Val: 0.6747, Test: 0.6488, Time: 0.14s
+FullGraph Epoch: 070, Loss: 0.5906, Val: 0.6928, Test: 0.6786, Time: 0.14s
+FullGraph Epoch: 080, Loss: 0.5882, Val: 0.6446, Test: 0.6131, Time: 0.15s
+FullGraph Epoch: 090, Loss: 0.5783, Val: 0.5904, Test: 0.5833, Time: 0.14s
+FullGraph Epoch: 100, Loss: 0.5666, Val: 0.4699, Test: 0.5060, Time: 0.15s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5806, Val: 0.3855, Test: 0.4345, Time: 0.26s
+Subgraph Epoch: 020, Loss: 0.5405, Val: 0.3855, Test: 0.4345, Time: 0.31s
+Subgraph Epoch: 030, Loss: 0.5654, Val: 0.3855, Test: 0.4345, Time: 0.27s
+Subgraph Epoch: 040, Loss: 0.5572, Val: 0.3855, Test: 0.4345, Time: 0.33s
+Subgraph Epoch: 050, Loss: 0.5383, Val: 0.3855, Test: 0.4345, Time: 0.28s
+Subgraph Epoch: 060, Loss: 0.5507, Val: 0.3855, Test: 0.4345, Time: 0.59s
+Subgraph Epoch: 070, Loss: 0.5292, Val: 0.3855, Test: 0.4345, Time: 0.73s
+Subgraph Epoch: 080, Loss: 0.5340, Val: 0.3855, Test: 0.4345, Time: 0.60s
+Subgraph Epoch: 090, Loss: 0.5406, Val: 0.3855, Test: 0.4345, Time: 0.67s
+Subgraph Epoch: 100, Loss: 0.5412, Val: 0.3855, Test: 0.4345, Time: 0.68s
+
+>>> Pooling Method: MIN
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6823, Val: 0.6145, Test: 0.5655, Time: 0.13s
+FullGraph Epoch: 020, Loss: 0.6554, Val: 0.6145, Test: 0.5655, Time: 0.17s
+FullGraph Epoch: 030, Loss: 0.6175, Val: 0.6145, Test: 0.5655, Time: 0.13s
+FullGraph Epoch: 040, Loss: 0.6123, Val: 0.6145, Test: 0.5655, Time: 0.15s
+FullGraph Epoch: 050, Loss: 0.6066, Val: 0.6145, Test: 0.5655, Time: 0.15s
+FullGraph Epoch: 060, Loss: 0.5962, Val: 0.6747, Test: 0.6310, Time: 0.16s
+FullGraph Epoch: 070, Loss: 0.5788, Val: 0.7048, Test: 0.6905, Time: 0.13s
+FullGraph Epoch: 080, Loss: 0.5794, Val: 0.7289, Test: 0.7560, Time: 0.13s
+FullGraph Epoch: 090, Loss: 0.5733, Val: 0.7289, Test: 0.7619, Time: 0.14s
+FullGraph Epoch: 100, Loss: 0.5713, Val: 0.7229, Test: 0.7679, Time: 0.16s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5828, Val: 0.6265, Test: 0.6190, Time: 0.23s
+Subgraph Epoch: 020, Loss: 0.5681, Val: 0.7048, Test: 0.7798, Time: 0.25s
+Subgraph Epoch: 030, Loss: 0.5664, Val: 0.7349, Test: 0.7500, Time: 0.26s
+Subgraph Epoch: 040, Loss: 0.5651, Val: 0.6928, Test: 0.7976, Time: 0.24s
+Subgraph Epoch: 050, Loss: 0.5709, Val: 0.6867, Test: 0.7798, Time: 0.26s
+Subgraph Epoch: 060, Loss: 0.5728, Val: 0.6928, Test: 0.7976, Time: 0.53s
+Subgraph Epoch: 070, Loss: 0.5723, Val: 0.6867, Test: 0.7798, Time: 0.66s
+Subgraph Epoch: 080, Loss: 0.5639, Val: 0.6928, Test: 0.7976, Time: 0.64s
+Subgraph Epoch: 090, Loss: 0.5632, Val: 0.6928, Test: 0.7798, Time: 0.75s
+Subgraph Epoch: 100, Loss: 0.5830, Val: 0.6988, Test: 0.7798, Time: 0.64s
+
+>> Training GIN on TUDataset
+
+>>> Pooling Method: AVG
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6320, Val: 0.6325, Test: 0.5952, Time: 0.17s
+FullGraph Epoch: 020, Loss: 0.6140, Val: 0.6867, Test: 0.6310, Time: 0.16s
+FullGraph Epoch: 030, Loss: 0.5980, Val: 0.6446, Test: 0.5893, Time: 0.17s
+FullGraph Epoch: 040, Loss: 0.5823, Val: 0.6205, Test: 0.5714, Time: 0.17s
+FullGraph Epoch: 050, Loss: 0.5828, Val: 0.6446, Test: 0.6012, Time: 0.16s
+FullGraph Epoch: 060, Loss: 0.5754, Val: 0.6566, Test: 0.6071, Time: 0.16s
+FullGraph Epoch: 070, Loss: 0.5611, Val: 0.6386, Test: 0.5833, Time: 0.14s
+FullGraph Epoch: 080, Loss: 0.5569, Val: 0.7229, Test: 0.6905, Time: 0.16s
+FullGraph Epoch: 090, Loss: 0.5572, Val: 0.7470, Test: 0.6964, Time: 0.18s
+FullGraph Epoch: 100, Loss: 0.5573, Val: 0.7470, Test: 0.7024, Time: 0.17s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.6320, Val: 0.6928, Test: 0.6726, Time: 0.33s
+Subgraph Epoch: 020, Loss: 0.6355, Val: 0.6627, Test: 0.6845, Time: 0.29s
+Subgraph Epoch: 030, Loss: 0.6184, Val: 0.7289, Test: 0.6667, Time: 0.29s
+Subgraph Epoch: 040, Loss: 0.6219, Val: 0.7048, Test: 0.6786, Time: 0.30s
+Subgraph Epoch: 050, Loss: 0.6108, Val: 0.6566, Test: 0.6607, Time: 0.34s
+Subgraph Epoch: 060, Loss: 0.6142, Val: 0.6145, Test: 0.6667, Time: 0.42s
+Subgraph Epoch: 070, Loss: 0.6086, Val: 0.7470, Test: 0.7024, Time: 0.99s
+Subgraph Epoch: 080, Loss: 0.6133, Val: 0.7169, Test: 0.6905, Time: 1.15s
+Subgraph Epoch: 090, Loss: 0.6087, Val: 0.7169, Test: 0.7202, Time: 1.16s
+Subgraph Epoch: 100, Loss: 0.6108, Val: 0.7169, Test: 0.6786, Time: 1.07s
+
+>>> Pooling Method: MAX
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.6129, Val: 0.6325, Test: 0.6131, Time: 0.18s
+FullGraph Epoch: 020, Loss: 0.5899, Val: 0.7169, Test: 0.7321, Time: 0.19s
+FullGraph Epoch: 030, Loss: 0.5541, Val: 0.6928, Test: 0.7560, Time: 0.17s
+FullGraph Epoch: 040, Loss: 0.5266, Val: 0.7048, Test: 0.7738, Time: 0.18s
+FullGraph Epoch: 050, Loss: 0.4975, Val: 0.6747, Test: 0.7976, Time: 0.18s
+FullGraph Epoch: 060, Loss: 0.4962, Val: 0.7169, Test: 0.7381, Time: 0.20s
+FullGraph Epoch: 070, Loss: 0.4918, Val: 0.7048, Test: 0.7619, Time: 0.16s
+FullGraph Epoch: 080, Loss: 0.4829, Val: 0.7229, Test: 0.7738, Time: 0.18s
+FullGraph Epoch: 090, Loss: 0.4889, Val: 0.7349, Test: 0.7619, Time: 0.20s
+FullGraph Epoch: 100, Loss: 0.4712, Val: 0.7530, Test: 0.7440, Time: 0.18s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5573, Val: 0.5542, Test: 0.6310, Time: 0.32s
+Subgraph Epoch: 020, Loss: 0.5584, Val: 0.3855, Test: 0.4405, Time: 0.31s
+Subgraph Epoch: 030, Loss: 0.5410, Val: 0.4157, Test: 0.4940, Time: 0.35s
+Subgraph Epoch: 040, Loss: 0.5337, Val: 0.4578, Test: 0.5179, Time: 0.35s
+Subgraph Epoch: 050, Loss: 0.5394, Val: 0.3855, Test: 0.4405, Time: 0.36s
+Subgraph Epoch: 060, Loss: 0.5414, Val: 0.3855, Test: 0.4405, Time: 0.40s
+Subgraph Epoch: 070, Loss: 0.5284, Val: 0.3855, Test: 0.4345, Time: 0.71s
+Subgraph Epoch: 080, Loss: 0.5320, Val: 0.3855, Test: 0.4345, Time: 0.96s
+Subgraph Epoch: 090, Loss: 0.5217, Val: 0.4096, Test: 0.4643, Time: 1.03s
+Subgraph Epoch: 100, Loss: 0.5305, Val: 0.3855, Test: 0.4345, Time: 0.95s
+
+>>> Pooling Method: MIN
+
+=== Training Full Graph ===
+FullGraph Epoch: 010, Loss: 0.7116, Val: 0.3916, Test: 0.4345, Time: 0.17s
+FullGraph Epoch: 020, Loss: 0.7113, Val: 0.3855, Test: 0.4345, Time: 0.16s
+FullGraph Epoch: 030, Loss: 0.6990, Val: 0.3916, Test: 0.4345, Time: 0.16s
+FullGraph Epoch: 040, Loss: 0.6780, Val: 0.6145, Test: 0.5655, Time: 0.15s
+FullGraph Epoch: 050, Loss: 0.6375, Val: 0.6145, Test: 0.5655, Time: 0.16s
+FullGraph Epoch: 060, Loss: 0.6216, Val: 0.6145, Test: 0.5655, Time: 0.20s
+FullGraph Epoch: 070, Loss: 0.6050, Val: 0.6145, Test: 0.5655, Time: 0.16s
+FullGraph Epoch: 080, Loss: 0.5802, Val: 0.6024, Test: 0.5952, Time: 0.17s
+FullGraph Epoch: 090, Loss: 0.5750, Val: 0.6325, Test: 0.6012, Time: 0.18s
+FullGraph Epoch: 100, Loss: 0.5775, Val: 0.6988, Test: 0.6964, Time: 0.18s
+
+=== Training with Subgraph Sampling ===
+Subgraph Epoch: 010, Loss: 0.5956, Val: 0.6988, Test: 0.7738, Time: 0.29s
+Subgraph Epoch: 020, Loss: 0.5993, Val: 0.7108, Test: 0.7917, Time: 0.27s
+Subgraph Epoch: 030, Loss: 0.5872, Val: 0.6988, Test: 0.7798, Time: 0.32s
+Subgraph Epoch: 040, Loss: 0.5601, Val: 0.7108, Test: 0.7917, Time: 0.31s
+Subgraph Epoch: 050, Loss: 0.5596, Val: 0.6747, Test: 0.8155, Time: 0.34s
+Subgraph Epoch: 060, Loss: 0.5827, Val: 0.6807, Test: 0.7798, Time: 0.68s
+Subgraph Epoch: 070, Loss: 0.5773, Val: 0.7229, Test: 0.7917, Time: 0.91s
+Subgraph Epoch: 080, Loss: 0.5736, Val: 0.6446, Test: 0.7619, Time: 0.90s
+Subgraph Epoch: 090, Loss: 0.5799, Val: 0.6928, Test: 0.8274, Time: 0.98s
+Subgraph Epoch: 100, Loss: 0.5693, Val: 0.6807, Test: 0.7738, Time: 5.76s
+
+=== FINAL SUMMARY ===
+
+[FULL GRAPH TRAINING]
+Dataset		Model	Test Acc	Time(sec/epoch)
+------------------------------------------------------------
+TUDataset		GCN		0.6905		0.1752
+TUDataset		GAT		0.6964		0.3066
+TUDataset		SAGE	0.6548		0.1477
+TUDataset		GIN		0.7321		0.1666
+
+[SUBGRAPH TRAINING]
+Dataset		Model	Test Acc	Time(sec/epoch)	Speedup
+----------------------------------------------------------------------
+TUDataset		GCN		0.7024		0.4256		0.4x
+TUDataset		GAT		0.6488		0.6231		0.5x
+TUDataset		SAGE	0.7262		0.4871		0.3x
+TUDataset		GIN		0.6845		0.6032		0.3x
+
+[POOLING METHOD COMPARISON]
+
+Dataset: TUDataset
+Mode	Model	Pool		Test Acc
+--------------------------------------------------
+Full		GCN		AVG		0.6905
+Sub		GCN		AVG		0.7024
+Full		GCN		MAX		0.7619
+Sub		GCN		MAX		0.7857
+Full		GCN		MIN		0.7679
+Sub		GCN		MIN		0.7381
+Full		GAT		AVG		0.6964
+Sub		GAT		AVG		0.6488
+Full		GAT		MAX		0.7321
+Sub		GAT		MAX		0.4464
+Full		GAT		MIN		0.7560
+Sub		GAT		MIN		0.7619
+Full		SAGE	AVG		0.6548
+Sub		SAGE	AVG		0.7262
+Full		SAGE	MAX		0.6786
+Sub		SAGE	MAX		0.7143
+Full		SAGE	MIN		0.7738
+Sub		SAGE	MIN		0.7798
+Full		GIN		AVG		0.7321
+Sub		GIN		AVG		0.6845
+Full		GIN		MAX		0.7619
+Sub		GIN		MAX		0.8036
+Full		GIN		MIN		0.6964
+Sub		GIN		MIN		0.8512
+
+[Done] exited with code=0 in 1178.644 seconds
